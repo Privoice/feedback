@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Envoyer un Retour sur Discord / Send a Retour on Discord
+    # Owner: replace with the permanent invite of the Privoice Discord before installing (see README.md).
+    url: https://discord.gg/e3SdZNk9vh
+    about: Utilisez la commande /feedback sur le Discord Privoice. / Use the /feedback command on the Privoice Discord.
